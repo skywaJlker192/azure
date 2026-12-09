@@ -14,6 +14,9 @@
 ## сайт-хранилище JSON 
 <img width="1294" height="506" alt="image" src="https://github.com/user-attachments/assets/eaaef50f-09f8-4c60-86ff-b12d961a851d" />
 <img width="1864" height="916" alt="image" src="https://github.com/user-attachments/assets/3c68eb07-6ca9-47b6-b7ab-8ef37d8d2fca" />
+<img width="789" height="230" alt="image" src="https://github.com/user-attachments/assets/75584340-5a07-49c4-ad90-3ccb7a7dd9f3" />
+<img width="845" height="491" alt="image" src="https://github.com/user-attachments/assets/814d172d-0f29-4010-86e4-2c601bc7e0c4" />
+<img width="845" height="695" alt="image" src="https://github.com/user-attachments/assets/e1f60c8a-48d8-4987-9455-f3e7c4b4935c" />
 
 <img width="854" height="606" alt="image" src="https://github.com/user-attachments/assets/53971f48-497a-4e6e-831f-621ea1e4a000" />
 <img width="857" height="700" alt="image" src="https://github.com/user-attachments/assets/0a598bea-70cb-46f4-8b26-1a19639217ba" />
