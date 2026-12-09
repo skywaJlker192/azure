@@ -1,3 +1,5 @@
+<img width="252" height="67" alt="image" src="https://github.com/user-attachments/assets/bba7bc7b-60e2-4d0f-ba82-6be9ef648c4a" />
+
 вот
 1
 <img width="1010" height="803" alt="image" src="https://github.com/user-attachments/assets/ff2f71af-88f5-478e-9d12-0f452c0fff4e" />
