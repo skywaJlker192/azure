@@ -1,4 +1,5 @@
-<img width="252" height="67" alt="image" src="https://github.com/user-attachments/assets/bba7bc7b-60e2-4d0f-ba82-6be9ef648c4a" />
+<img width="240" height="38" alt="image" src="https://github.com/user-attachments/assets/fe4b47ba-1611-4ed2-bb58-2fedfbc04935" />
+
 
 вот
 1
